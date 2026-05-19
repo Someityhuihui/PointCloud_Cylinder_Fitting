@@ -1,0 +1,3 @@
+/home/someityhuihui/cylinder_fitting/build/CMakeFiles/cylinder_fitting.dir
+/home/someityhuihui/cylinder_fitting/build/CMakeFiles/edit_cache.dir
+/home/someityhuihui/cylinder_fitting/build/CMakeFiles/rebuild_cache.dir

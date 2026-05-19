@@ -1,0 +1,4 @@
+# Cylinder Fitting Results
+# Format: label x y z radius length axis_x axis_y axis_z num_points num_inliers
+
+0 0.00395893 0.00371385 0.0701786 0.690685 0.663891 9.35989e-05 1.81898e-16 -1 27773 9090
